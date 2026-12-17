@@ -1,5 +1,9 @@
 {
   "customerId": "CUST-001",
+  "currentAddress": "45, 3rd Cross, 5th Block, Koramangala, Bengaluru 560095",
+"mobileLast4": "0001",
+"email": "priya.sharma@example.com",
+"recentEvents": [ { "type": "CARD_REPORTED_LOST", "date": "<set by BlockCard step>" } ]
   "name": "Priya Sharma",
   "cardLast4": "4821",
   "transactions": [
